@@ -119,13 +119,13 @@ def style() -> str:
     return f"""  <style>
     :root {{
       color-scheme: light dark;
-      --bg: #0d1117; --border: #30363d; --text: #f0f6fc; --muted: #9198a1; --accent: #f0883e;
+      --bg: #0d1117; --border: #30363d; --text: #f0f6fc; --muted: #9198a1;
       --pt: #151b23; --pf: #11161d; --ps: #0f1319;
       {level_vars(DARK_LEVELS, 0.78, 0.58, 0.62)}
     }}
     @media (prefers-color-scheme: light) {{
       :root {{
-        --bg: #ffffff; --border: #d1d9e0; --text: #1f2328; --muted: #59636e; --accent: #bc4c00;
+        --bg: #ffffff; --border: #d1d9e0; --text: #1f2328; --muted: #59636e;
         --pt: #f6f8fa; --pf: #e3e8ed; --ps: #d6dce2;
         {level_vars(LIGHT_LEVELS, 0.9, 0.78, 0.85)}
       }}
@@ -133,7 +133,6 @@ def style() -> str:
     text {{ font-family: {FONT}; fill: var(--text); }}
     .bg {{ fill: var(--bg); stroke: var(--border); }}
     .muted {{ fill: var(--muted); }}
-    .accent {{ fill: var(--accent); }}
     .pt {{ fill: var(--pt); }} .pf {{ fill: var(--pf); }} .ps {{ fill: var(--ps); }}
     {level_classes}
     .grow {{
@@ -198,23 +197,22 @@ def render_city(data: dict) -> str:
 
     peak_week, peak_row, peak_date, peak_count, _ = max(cells, key=lambda cell: cell[3])
 
-    # Put the grid as high as it can go without a tower (or the peak label)
-    # reaching into the header. The card height follows from that.
+    # Put the grid as high as it can go without a tower reaching into the
+    # header. The card height follows from that.
     w_step, d_step = (11.4, 2.8), (7.6, -7.2)
     probe = View(0, 0, w_step, d_step)
     highest = min(
         probe.at(week + 0.1, 6 - row + 0.9, tower_height(count))[1]
         for week, row, _, count, _ in cells
     )
-    peak_y = probe.at(peak_week + 0.5, 6 - peak_row + 0.5, tower_height(peak_count))[1]
-    oy = max(104 - highest, 108 - peak_y, 104 - probe.at(-0.5, 7.4)[1])
+    oy = max(104 - highest, 104 - probe.at(-0.5, 7.4)[1])
     view = View(107, oy, w_step, d_step)
 
     # The stats go below the front edge of the plate, on the left.
     edge_left = view.at(-0.5, -1.9)
     edge_right = view.at(week_count + 0.5, -1.9)
     slope = (edge_right[1] - edge_left[1]) / (edge_right[0] - edge_left[0])
-    stats_y = edge_left[1] + 9 + (430 - edge_left[0]) * slope + 44
+    stats_y = edge_left[1] + 9 + (525 - edge_left[0]) * slope + 26
     width = 860
     height = round(max(stats_y + 20, edge_right[1] + 9) + 26)
 
@@ -246,26 +244,6 @@ def render_city(data: dict) -> str:
         for week, month in starts
     ]
 
-    # Label the busiest day, to the right of its tower unless that runs off the card.
-    peak = ""
-    if peak_count > 0:
-        tx, ty = view.at(peak_week + 0.5, 6 - peak_row + 0.5, tower_height(peak_count))
-        peak_text = f"{peak_count} on {short_date(peak_date)}"
-        pill_w = len(peak_text) * 6.3 + 16
-        side = 1 if tx + 16 + pill_w < width - 20 else -1
-        x_end = tx + side * 16
-        pill_x = x_end if side == 1 else x_end - pill_w
-        peak = (
-            f'  <g class="fade">\n'
-            f'    <line x1="{tx + side * 3:.1f}" y1="{ty - 3:.1f}" x2="{x_end:.1f}" y2="{ty - 16:.1f}" '
-            f'stroke="var(--accent)" stroke-width="1.2"/>\n'
-            f'    <rect x="{pill_x:.1f}" y="{ty - 27:.1f}" width="{pill_w:.1f}" height="20" rx="10" '
-            f'fill="var(--bg)" stroke="var(--accent)"/>\n'
-            f'    <text class="accent" x="{pill_x + pill_w / 2:.1f}" y="{ty - 13:.1f}" '
-            f'font-size="11" font-weight="600" text-anchor="middle">{peak_text}</text>\n'
-            f"  </g>"
-        )
-
     active_days = sum(1 for cell in cells if cell[3] > 0)
     average = round(stats["total"] / active_days) if active_days else 0
     numbers = [
@@ -273,6 +251,7 @@ def render_city(data: dict) -> str:
         (day_count(stats["longest_streak"]), "longest streak"),
         (day_count(stats["current_streak"]), "current streak"),
         (f"{average}", "per active day"),
+        (f"{peak_count}", f"best day, {short_date(peak_date)}" if peak_count else "best day"),
     ]
     stat_lines = []
     for index, (value, label) in enumerate(numbers):
@@ -316,7 +295,6 @@ def render_city(data: dict) -> str:
         "  <g>",
         *towers,
         "  </g>",
-        peak,
         "  <g>",
         *stat_lines,
         "  </g>",
@@ -346,7 +324,7 @@ def tower_row(
             + "</g>"
         )
         x, y = view.at(index + 0.5, 0.5, h)
-        look = 'class="accent" font-weight="600"' if value == top and value > 0 else 'class="muted"'
+        look = 'font-weight="600"' if value == top and value > 0 else 'class="muted"'
         texts.append(
             f'    <text {look} x="{x:.1f}" y="{y - 9:.1f}" font-size="11" '
             f'text-anchor="middle">{value:,}</text>'
