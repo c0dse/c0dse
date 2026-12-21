@@ -72,8 +72,8 @@
     <g class="grow" style="animation-delay:560ms"><polygon class="f2" points="288.1,295.1 307.3,298.3 307.3,219.0 288.1,215.8"/><polygon class="s2" points="307.3,298.3 316.9,292.9 316.9,213.5 307.3,219.0"/><polygon class="t2" points="288.1,215.8 307.3,219.0 316.9,213.5 297.7,210.3"/></g>
     <g class="grow" style="animation-delay:630ms"><polygon class="f1" points="318.1,300.1 337.3,303.3 337.3,285.6 318.1,282.4"/><polygon class="s1" points="337.3,303.3 346.9,297.9 346.9,280.2 337.3,285.6"/><polygon class="t1" points="318.1,282.4 337.3,285.6 346.9,280.2 327.7,277.0"/></g>
     <g class="grow" style="animation-delay:700ms"><polygon class="f4" points="348.1,305.1 367.3,308.3 367.3,123.3 348.1,120.1"/><polygon class="s4" points="367.3,308.3 376.9,302.9 376.9,117.9 367.3,123.3"/><polygon class="t4" points="348.1,120.1 367.3,123.3 376.9,117.9 357.7,114.7"/></g>
-    <g class="grow" style="animation-delay:770ms"><polygon class="f1" points="378.1,310.1 397.3,313.3 397.3,281.7 378.1,278.5"/><polygon class="s1" points="397.3,313.3 406.9,307.9 406.9,276.3 397.3,281.7"/><polygon class="t1" points="378.1,278.5 397.3,281.7 406.9,276.3 387.7,273.1"/></g>
-    <g class="grow" style="animation-delay:500ms"><polygon class="f4" points="535.1,255.1 554.3,258.3 554.3,95.0 535.1,91.8"/><polygon class="s4" points="554.3,258.3 563.9,252.9 563.9,89.5 554.3,95.0"/><polygon class="t4" points="535.1,91.8 554.3,95.0 563.9,89.5 544.7,86.3"/></g>
+    <g class="grow" style="animation-delay:770ms"><polygon class="f1" points="378.1,310.1 397.3,313.3 397.3,278.6 378.1,275.4"/><polygon class="s1" points="397.3,313.3 406.9,307.9 406.9,273.2 397.3,278.6"/><polygon class="t1" points="378.1,275.4 397.3,278.6 406.9,273.2 387.7,270.0"/></g>
+    <g class="grow" style="animation-delay:500ms"><polygon class="f4" points="535.1,255.1 554.3,258.3 554.3,89.6 535.1,86.4"/><polygon class="s4" points="554.3,258.3 563.9,252.9 563.9,84.1 554.3,89.6"/><polygon class="t4" points="535.1,86.4 554.3,89.6 563.9,84.1 544.7,80.9"/></g>
     <g class="grow" style="animation-delay:570ms"><polygon class="f4" points="565.1,260.1 584.3,263.3 584.3,117.7 565.1,114.5"/><polygon class="s4" points="584.3,263.3 593.9,257.9 593.9,112.2 584.3,117.7"/><polygon class="t4" points="565.1,114.5 584.3,117.7 593.9,112.2 574.7,109.0"/></g>
     <g class="grow" style="animation-delay:640ms"><polygon class="f4" points="595.1,265.1 614.3,268.3 614.3,113.5 595.1,110.3"/><polygon class="s4" points="614.3,268.3 623.9,262.9 623.9,108.1 614.3,113.5"/><polygon class="t4" points="595.1,110.3 614.3,113.5 623.9,108.1 604.7,104.9"/></g>
     <g class="grow" style="animation-delay:710ms"><polygon class="f4" points="625.1,270.1 644.3,273.3 644.3,88.3 625.1,85.1"/><polygon class="s4" points="644.3,273.3 653.9,267.9 653.9,82.9 644.3,88.3"/><polygon class="t4" points="625.1,85.1 644.3,88.3 653.9,82.9 634.7,79.7"/></g>
@@ -104,9 +104,9 @@
     <text class="muted" font-size="11" text-anchor="middle" transform="matrix(0.986 0.164 -0.870 0.493 313.3 309.9)">Oct</text>
     <text font-weight="600" x="362.5" y="110.0" font-size="11" text-anchor="middle">1,119</text>
     <text class="muted" font-size="11" text-anchor="middle" transform="matrix(0.986 0.164 -0.870 0.493 343.3 314.9)">Nov</text>
-    <text class="muted" x="392.5" y="268.4" font-size="11" text-anchor="middle">191</text>
+    <text class="muted" x="392.5" y="265.3" font-size="11" text-anchor="middle">210</text>
     <text class="muted" font-size="11" text-anchor="middle" transform="matrix(0.986 0.164 -0.870 0.493 373.3 319.9)">Dec</text>
-    <text class="muted" x="549.5" y="81.7" font-size="11" text-anchor="middle">573</text>
+    <text class="muted" x="549.5" y="76.2" font-size="11" text-anchor="middle">592</text>
     <text class="muted" font-size="11" text-anchor="middle" transform="matrix(0.986 0.164 -0.870 0.493 530.3 264.9)">Mon</text>
     <text class="muted" x="579.5" y="104.3" font-size="11" text-anchor="middle">511</text>
     <text class="muted" font-size="11" text-anchor="middle" transform="matrix(0.986 0.164 -0.870 0.493 560.3 269.9)">Tue</text>
