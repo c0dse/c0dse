@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="860" height="372" viewBox="0 0 860 372" role="img" aria-labelledby="title desc">
   <title id="title">GitHub contributions in 3D</title>
-  <desc id="desc">Each block is one day from 21 Dec 2025 to 24 Dec 2026. Taller and greener means more contributions. 2,957 contributions in total, the busiest day was 5 Nov with 230.</desc>
+  <desc id="desc">Each block is one day from 21 Dec 2025 to 25 Dec 2026. Taller and greener means more contributions. 2,989 contributions in total, the busiest day was 5 Nov with 230.</desc>
   <style>
     :root {
       color-scheme: light dark;
@@ -56,8 +56,8 @@
     <linearGradient id="s4" x1="0" y1="0" x2="0" y2="1"><stop offset="0" class="s4a"/><stop offset="1" class="s4b"/></linearGradient>
   </defs>
   <rect class="bg" x="0.5" y="0.5" width="859" height="371" rx="6"/>
-  <text x="32" y="50" font-size="22" font-weight="600">2,957 contributions</text>
-  <text class="muted" x="32" y="72" font-size="13">in the last year, as of 24 Dec 2026</text>
+  <text x="32" y="50" font-size="22" font-weight="600">2,989 contributions</text>
+  <text class="muted" x="32" y="72" font-size="13">in the last year, as of 25 Dec 2026</text>
   <g>
     <text class="muted" x="722" y="50" font-size="11" text-anchor="end">Less</text>
     <text class="muted" x="828" y="50" font-size="11" text-anchor="end">More</text>
@@ -450,15 +450,16 @@
     <polygon class="f0" points="747.3,273.6 756.4,275.8 756.4,274.6 747.3,272.4"/><polygon class="s0" points="756.4,275.8 762.5,270.0 762.5,268.8 756.4,274.6"/><polygon class="t0" points="747.3,272.4 756.4,274.6 762.5,268.8 753.4,266.6"/>
     <g class="grow" style="animation-delay:1048ms"><polygon class="f1" points="739.7,280.8 748.8,283.0 748.8,231.1 739.7,228.9"/><polygon class="s1" points="748.8,283.0 754.9,277.2 754.9,225.4 748.8,231.1"/><polygon class="t1" points="739.7,228.9 748.8,231.1 754.9,225.4 745.8,223.1"/></g>
     <g class="grow" style="animation-delay:1056ms"><polygon class="f1" points="732.1,288.0 741.2,290.2 741.2,246.8 732.1,244.5"/><polygon class="s1" points="741.2,290.2 747.3,284.4 747.3,241.0 741.2,246.8"/><polygon class="t1" points="732.1,244.5 741.2,246.8 747.3,241.0 738.2,238.8"/></g>
-    <g class="grow" style="animation-delay:1064ms"><polygon class="f1" points="724.5,295.2 733.6,297.4 733.6,252.5 724.5,250.2"/><polygon class="s1" points="733.6,297.4 739.7,291.6 739.7,246.7 733.6,252.5"/><polygon class="t1" points="724.5,250.2 733.6,252.5 739.7,246.7 730.6,244.5"/></g>
-    <polygon class="f0" points="716.9,302.4 726.0,304.6 726.0,303.4 716.9,301.2"/><polygon class="s0" points="726.0,304.6 732.1,298.8 732.1,297.6 726.0,303.4"/><polygon class="t0" points="716.9,301.2 726.0,303.4 732.1,297.6 723.0,295.4"/>
+    <g class="grow" style="animation-delay:1064ms"><polygon class="f2" points="724.5,295.2 733.6,297.4 733.6,225.3 724.5,223.1"/><polygon class="s2" points="733.6,297.4 739.7,291.6 739.7,219.5 733.6,225.3"/><polygon class="t2" points="724.5,223.1 733.6,225.3 739.7,219.5 730.6,217.3"/></g>
+    <g class="grow" style="animation-delay:1072ms"><polygon class="f1" points="716.9,302.4 726.0,304.6 726.0,269.9 716.9,267.7"/><polygon class="s1" points="726.0,304.6 732.1,298.8 732.1,264.1 726.0,269.9"/><polygon class="t1" points="716.9,267.7 726.0,269.9 732.1,264.1 723.0,261.9"/></g>
+    <polygon class="f0" points="709.3,309.6 718.4,311.8 718.4,310.6 709.3,308.4"/><polygon class="s0" points="718.4,311.8 724.5,306.0 724.5,304.8 718.4,310.6"/><polygon class="t0" points="709.3,308.4 718.4,310.6 724.5,304.8 715.4,302.6"/>
   </g>
   <g>
-    <text x="32" y="326" font-size="20" font-weight="600">148</text>
+    <text x="32" y="326" font-size="20" font-weight="600">149</text>
     <text class="muted" x="32" y="346" font-size="11">active days</text>
     <text x="132" y="326" font-size="20" font-weight="600">12 days</text>
     <text class="muted" x="132" y="346" font-size="11">longest streak</text>
-    <text x="232" y="326" font-size="20" font-weight="600">3 days</text>
+    <text x="232" y="326" font-size="20" font-weight="600">4 days</text>
     <text class="muted" x="232" y="346" font-size="11">current streak</text>
     <text x="332" y="326" font-size="20" font-weight="600">20</text>
     <text class="muted" x="332" y="346" font-size="11">per active day</text>
